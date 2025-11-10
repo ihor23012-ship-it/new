@@ -1,0 +1,9 @@
+{
+  "scan_type": "private_key",
+  "network": "ethereum",
+  "threads": 10,
+  "delay": 100,
+  "timeout": 30,
+  "verbose": false,
+  "save_found_only": true
+}
